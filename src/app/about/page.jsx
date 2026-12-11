@@ -27,8 +27,8 @@ function Culture() {
         invert
       >
         <p>
-          Unveil the ensemble of handpicked experts that make up VBS. We´re not
-          just a team; we´re a closely-knit family of enthusiasts, each
+          Unveil the ensemble of handpicked experts that make up VBS. We’re not
+          just a team; we’re a closely-knit family of enthusiasts, each
           contributing a unique skill set to create groundbreaking blockchain
           and Web3 solutions.
         </p>
@@ -170,14 +170,14 @@ export default async function About() {
           <p>
             VBS is the brainchild of a cadre of long-time friends and
             collaborators who saw the untapped potential of blockchain
-            technology. Our journey began with a shared vision, and it´s that
-            camaraderie and understanding of each other´s strengths that set us
+            technology. Our journey began with a shared vision, and it’s that
+            camaraderie and understanding of each other’s strengths that set us
             apart.
           </p>
           <p>
-            We´re more than just a group of experts; we´re a harmonious unit.
+            We’re more than just a group of experts; we’re a harmonious unit.
             Each member of VBS brings something invaluable to the table, and
-            it´s this synergy that allows us to deliver solutions that are not
+            it’s this synergy that allows us to deliver solutions that are not
             just effective but revolutionary. Our commitment to transparency,
             trust, and unparalleled quality is what makes us a beacon in the
             blockchain and Web3 landscape.

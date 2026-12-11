@@ -56,7 +56,7 @@ function ContactForm() {
           Thank you for reaching out to VBS!
         </h2>
         <p className="rounded-lg bg-green-100 p-4 text-lg font-semibold text-green-700 shadow-md">
-          Your inquiry is important to us, and we´ll get back to you shortly.
+          Your inquiry is important to us, and we’ll get back to you shortly.
         </p>
         <p className="text-md text-gray-800">
           In the meantime, feel free to explore our{' '}
@@ -64,13 +64,13 @@ function ContactForm() {
             Case-studies
           </Link>{' '}
           and{' '}
-          <Link href="/articles" className="text-blue-700 hover:underline">
+          <Link href="/blog" className="text-blue-700 hover:underline">
             Articles
           </Link>{' '}
           page for valuable insights.
         </p>
         <p className="text-md text-gray-800">
-          Don´t miss out on our latest updates!{' '}
+          Don’t miss out on our latest updates!{' '}
           <Link href="/#newsletter-signup" className="text-blue-700 hover:underline">
             Sign up for our newsletter
           </Link>{' '}
@@ -113,7 +113,7 @@ function ContactForm() {
             name="phone"
             autoComplete="tel"
           />
-          <TextInput state={state} label="Message" name="message" autoComplete="message" />
+          <TextInput state={state} label="Message" name="message" />
           <div className="border border-neutral-300 px-6 py-8 first:rounded-t-2xl last:rounded-b-2xl">
             <fieldset>
               <legend className="text-base/6 text-neutral-500">Budget</legend>

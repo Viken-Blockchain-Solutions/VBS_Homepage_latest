@@ -145,14 +145,14 @@ export default async function Web3() {
     <>
       <PageIntro eyebrow="Our Web3 Library" title="Pioneering Decentralized Applications">
         <p>
-          Explore the frontier of decentralized applications with VBS. From NFT marketplaces to DeFi platforms, we´re shaping the future of online interactions.
+          Explore the frontier of decentralized applications with VBS. From NFT marketplaces to DeFi platforms, we’re shaping the future of online interactions.
         </p>
         <div className="mt-10 max-w-2xl space-y-6 text-base">
           <p>
             VBS was conceived with an ambition to unlock the vast possibilities of blockchain technology. Our suite of dApps, including the renowned NFTInsight, stands as a testament to our unwavering commitment to innovation.
           </p>
           <p>
-            At VBS, we´re not just technologists; we´re community builders. With a foundation of transparency, trust, and collaboration, we ensure our clients remain at the epicenter of our groundbreaking solutions.
+            At VBS, we’re not just technologists; we’re community builders. With a foundation of transparency, trust, and collaboration, we ensure our clients remain at the epicenter of our groundbreaking solutions.
           </p>
         </div>
       </PageIntro>

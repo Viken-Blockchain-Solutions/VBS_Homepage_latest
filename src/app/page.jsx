@@ -37,7 +37,7 @@ function Clients() {
       <Container>
         <FadeIn className="flex items-center gap-x-8">
           <h2 className="text-center font-display text-base font-semibold tracking-wider text-white sm:text-left">
-            We’ve had the pleasure of collaborating with numerous talented individuals on various projects
+            Companies that have built with us
           </h2>
           <div className="h-px flex-auto bg-neutral-800" />
         </FadeIn>
@@ -49,7 +49,7 @@ function Clients() {
             {clients.map(([client, logo]) => (
               <li key={client}>
                 <FadeIn>
-                  <Image src={logo} alt={client} optimized="true" autoFocus/>
+                  <Image src={logo} alt={client} />
                 </FadeIn>
               </li>
             ))}
@@ -68,7 +68,7 @@ function CaseStudies({ caseStudies }) {
         className="mt-24 sm:mt-32 lg:mt-40"
       >
         <p>
-          We harness blockchain to craft Web3, DeFi, and Privacy Solutions, transforming our clients´ visions. 
+          We harness blockchain to craft Web3, DeFi, and Privacy Solutions, transforming our clients’ visions. 
           Explore our case studies below to see our impactful collaborations.
         </p>
       </SectionIntro>
@@ -121,7 +121,7 @@ function Services() {
         className="mt-24 sm:mt-32 lg:mt-40"
       >
         <p>
-          Whether you´re identifying, exploring, or responding to new Web3 challenges, our expertise ensures a wealth of innovative solutions.
+          Whether you’re identifying, exploring, or responding to new Web3 challenges, our expertise ensures a wealth of innovative solutions.
         </p>
       </SectionIntro>
       <Container className="mt-16">
