@@ -9,6 +9,9 @@
     "lint": "next lint"
   },
   "browserslist": "defaults, not ie <= 11",
+  "engines": {
+    "node": "22.x"
+  },
   "dependencies": {
     "@formspree/react": "^2.5.1",
     "@leafac/rehype-shiki": "^2.2.1",
