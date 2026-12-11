@@ -83,5 +83,18 @@ export default async function config() {
     },
   })
 
-  return withMDX(nextConfig)
+  return withMDX({
+    ...nextConfig,
+    webpack(config) {
+      // Next 16 applies its own SWC pipeline to app files; the extra SWC
+      // loader that @next/mdx adds compiles the .mdx output as a client module
+      // and rejects `export const metadata`. Drop it, the MDX loader emits plain JS.
+      for (const rule of config.module.rules) {
+        if (rule.test instanceof RegExp && rule.test.test('page.mdx') && Array.isArray(rule.use)) {
+          rule.use = rule.use.filter((u) => !(u && u.loader && /next-swc-loader|babel/.test(u.loader)))
+        }
+      }
+      return config
+    },
+  })
 }
