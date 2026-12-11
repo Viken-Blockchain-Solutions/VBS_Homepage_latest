@@ -114,7 +114,7 @@ function Clients() {
             <li key={client} className="group">
               <FadeIn className="overflow-hidden">
                 <Border className="pt-12 group-[&:nth-child(-n+2)]:-mt-px sm:group-[&:nth-child(3)]:-mt-px lg:group-[&:nth-child(4)]:-mt-px">
-                  <Image src={logo} alt={client} optimized="true" />
+                  <Image src={logo} alt={client} />
                 </Border>
               </FadeIn>
             </li>
@@ -142,7 +142,7 @@ export default async function Work() {
       >
         <p>
           Merging innovation with dedication, we craft state-of-the-art solutions
-          tailored to our clients´ distinct challenges. Delve into our case studies
+          tailored to our clients’ distinct challenges. Delve into our case studies
           to experience the transformative power of our blockchain and Web3 initiatives.
         </p>
       </PageIntro>

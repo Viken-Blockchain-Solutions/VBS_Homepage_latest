@@ -56,7 +56,7 @@ function ContactForm() {
           Thank you for reaching out to VBS!
         </h2>
         <p className="rounded-lg bg-green-100 p-4 text-lg font-semibold text-green-700 shadow-md">
-          Your inquiry is important to us, and we´ll get back to you shortly.
+          Your inquiry is important to us, and we’ll get back to you shortly.
         </p>
         <p className="text-md text-gray-800">
           In the meantime, feel free to explore our{' '}
@@ -70,7 +70,7 @@ function ContactForm() {
           page for valuable insights.
         </p>
         <p className="text-md text-gray-800">
-          Don´t miss out on our latest updates!{' '}
+          Don’t miss out on our latest updates!{' '}
           <Link href="/#newsletter-signup" className="text-blue-700 hover:underline">
             Sign up for our newsletter
           </Link>{' '}

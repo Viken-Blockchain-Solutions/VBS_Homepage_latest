@@ -135,7 +135,7 @@ function Navigation() {
       </NavigationRow>
       <NavigationRow>
         <NavigationItem href="/web3">Web3 Library</NavigationItem>
-        <NavigationItem href="/">Coming Soon</NavigationItem>
+        <NavigationItem href="/contact">Contact</NavigationItem>
       </NavigationRow>
 
     </nav>
