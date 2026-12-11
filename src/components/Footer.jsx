@@ -31,7 +31,6 @@ const navigation = [
       { title: 'About', href: '/about' },
       { title: 'Process', href: '/process' },
       { title: 'Articles', href: '/blog' },
-      { title: 'Web3 library', href: '/web3' },
       { title: 'Contact us', href: '/contact' },
     ],
   },
