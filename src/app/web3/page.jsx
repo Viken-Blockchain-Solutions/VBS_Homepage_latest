@@ -75,7 +75,7 @@ const library = [
         name: 'Coming Soon: Decentralized Exchange',
         description: 'A state-of-the-art decentralized exchange platform offering secure, efficient, and user-friendly trading experiences.',
         image: { src: imageDex },
-        link: '#dex'
+        link: null
       },
     ],
   },
@@ -103,13 +103,21 @@ function Library() {
                     <li key={product.name}>
                       <FadeIn>
                         <div className="group relative overflow-hidden rounded-3xl bg-neutral-100 mb-4">
-                          <Link href={product.link}>
-                            <Image
-                              alt="WEB3"
+                          {product.link ? (
+                            <Link href={product.link}>
+                              <Image
+                              alt={product.name}
                               {...product.image}
                               className="h-96 w-full object-cover grayscale transition duration-500 motion-safe:group-hover:scale-105"
                             />
-                          </Link>
+                            </Link>
+                          ) : (
+                            <Image
+                              alt={product.name}
+                              {...product.image}
+                              className="h-96 w-full object-cover grayscale transition duration-500 motion-safe:group-hover:scale-105"
+                            />
+                          )}
                         </div>
                         <div>
                           <p className="font-display text-base/6 font-semibold tracking-wide text-neutral-950">
